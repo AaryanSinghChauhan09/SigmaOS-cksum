@@ -18,7 +18,7 @@ fn crc_table() -> [u32; 256] {
 }
 
 fn crc_update(crc: u32, byte: u32, table: &[u32; 256]) -> u32 {
-    ((crc << 8) ^ table[(((crc >> 24) ^ byte) & 0xff) as usize]) & 0xffff_ffff
+    (crc << 8) ^ table[(((crc >> 24) ^ byte) & 0xff) as usize]
 }
 
 /// POSIX.1 cksum: CRC over bytes then over the length (LSB first), inverted.
