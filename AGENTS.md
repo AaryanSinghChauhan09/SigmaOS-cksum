@@ -24,3 +24,7 @@ cargo fmt --check
 ## Component notes
 
 - cksum — CRC checksum and byte count
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-cksum-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
