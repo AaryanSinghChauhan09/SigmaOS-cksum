@@ -1,6 +1,6 @@
 ---
 name: sigmaos-cksum-maintenance
-description: Maintain SigmaOS-cksum (system): cksum — CRC checksum and byte count
+description: "Maintain SigmaOS-cksum (system): cksum — CRC checksum and byte count"
 ---
 
 # SigmaOS-cksum Maintenance & Parity Skill
