@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-cksum
 - **Description:** cksum — CRC checksum and byte count
-- **Implementation:** Rust crate — 2 source file(s), ~3351 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~3541 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
-- **Working tree:** 4 uncommitted change(s)
+- **Last commit:** Port cksum to faithful GNU coreutils 9.4 digest framework (2026-12-20)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
