@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  cksum
+- Provides:  `cksum`
 depends_on = 
 
 maturity
