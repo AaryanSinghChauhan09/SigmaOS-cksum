@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-cksum` code, tests, manifests, or doc
 |-------|-------|
 | **Name** | `SigmaOS-cksum` |
 | **Kebab** | `cksum` |
-| **Description** | cksum — CRC checksum and byte count |
+| **Description** | CRC checksum and byte count |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

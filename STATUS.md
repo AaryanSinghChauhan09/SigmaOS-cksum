@@ -3,7 +3,7 @@
 ## Component
 
 - **Name:** SigmaOS-cksum
-- **Description:** cksum — CRC checksum and byte count
+- **Description:** CRC checksum and byte count
 - **Manifest:** `COMPONENT.toml`
 - **Agent rules:** `AGENTS.md`
 

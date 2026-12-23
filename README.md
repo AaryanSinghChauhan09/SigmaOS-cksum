@@ -1,6 +1,6 @@
 # SigmaOS-cksum
 
-- **Description:** cksum — CRC checksum and byte count
+- **Description:** CRC checksum and byte count
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~3541 non-empty LOC
 - **Tests:** `tests/` present

@@ -1,6 +1,6 @@
 # SigmaOS-cksum Component Wiki
 
-cksum — CRC checksum and byte count
+CRC checksum and byte count
 
 ## Overview
 
