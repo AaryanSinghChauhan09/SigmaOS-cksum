@@ -41,6 +41,22 @@ next_milestone = Maintained
 See `AGENTS.md` — it is the authoritative rule set (build/test gates, no-unsafe, AAA tests,
 GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure defaults).
 
+## Debian-Track Readiness (Debian/Mint-style stability)
+
+`sigmaos-cksum` provides checksum verification used by Debian-track `.deb` integrity flows:
+
+- [ ] Signed `.deb` publish into `trixie-sigmaos` via `SigmaOS-pkgs-deb/scripts/publish-deb.sh` (maintainer GPG key `SIGMAOS_DEB_SIGN_KEY` from CI secrets).
+- [ ] Repo served over HTTPS at `SIGMAOS_DEB_REPO_URL`; referenced when building the Debian live image.
+- [ ] Installed-system verification on clean trixie: `apt install sigmaos-cksum`; `piuparts` install/upgrade and `autopkgtest` smoke green in CI.
+- [ ] cksum output byte-identical to Debian `coreutils` cksum on trixie (CRC-32 slicing-by-8, all algorithms, check-mode files).
+
+## Maintenance & R&D (Debian-like stability)
+
+- Track Debian `coreutils` stable releases and backport safe checksum semantics compatible with SigmaOS identity.
+- Maintain a compatibility matrix: every cksum flag/algorithm vs. Debian reference behavior, with exit-code fidelity notes.
+- Regression watch: run cksum differential tests on every Debian point release in CI; record results in `wiki/Regression-matrix.md`.
+- Research: reproducible digest output for deterministic package-verification fixtures.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next
